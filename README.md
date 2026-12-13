@@ -570,3 +570,18 @@ The status classification is covered by the host-native unit tests in `test/test
 - Ivan Lindel Hayahay
 
 Section B186
+
+## Live Demonstration
+
+The system will be demonstrated using physical ESP32-S3 hardware.
+
+1. Power on the system and verify Wi-Fi connectivity.
+2. Monitor temperature, humidity, and simulated soil moisture.
+3. Adjust the potentiometer to simulate dry soil.
+4. Verify the three-reading confirmation mechanism.
+5. Demonstrate Telegram, Gmail, ntfy, and Discord notifications.
+6. Restore normal soil moisture and verify recovery.
+7. Explain the cooldown mechanism using the recorded hardware test results.
+
+Supporting evidence is available in the [test plan](docs/test-plan.md), [test results](docs/results/), and [technical report](docs/technical-report.pdf).
+

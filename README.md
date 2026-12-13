@@ -387,6 +387,19 @@ The recorded output is saved in `docs/results/unit-test-results.txt`.
 
 These tests verify the shared logic independently of the ESP32 hardware. Hardware-dependent functions, sensor drivers and network notification services are verified separately through the functional and hardware integration tests.
 
+### Running the Unit Tests
+
+The host-native tests can be compiled using GCC without connecting an ESP32 board.
+
+```powershell
+gcc -std=c11 -Wall -Wextra -I src test/test_plant_logic.c src/plant_logic.c -o "$env:TEMP\plant_logic_tests.exe"
+& "$env:TEMP\plant_logic_tests.exe"
+```
+
+Verified using GCC 16.2.0: **36 passed, 0 failed**.
+
+[Unit Test Results](docs/results/unit-test-results.txt)
+
 ## Static Code Analysis
 
 Static analysis was run with the PlatformIO code checker (Cppcheck 2.11):

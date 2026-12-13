@@ -66,6 +66,24 @@ Wi-Fi + NTP time ---------------------------------------------------------------
 2. **Processing:** `monitoring_task` validates each reading and confirms the soil state after 3 consecutive readings.
 3. **Notification:** `notification_task` waits for a confirmed DRY state and a Wi-Fi connection, then sends the alert to all four services.
 
+### Architecture Diagrams
+
+**System Block Diagram**
+
+![System Block Diagram](docs/architecture/system-block-diagram.png)
+
+**Hardware Wiring Diagram**
+
+![Hardware Wiring Diagram](docs/architecture/hardware-wiring-diagram.png)
+
+**FreeRTOS Task Architecture**
+
+![FreeRTOS Task Architecture](docs/architecture/freertos-task-architecture.png)
+
+**Data Flow Diagram**
+
+![Data Flow Diagram](docs/architecture/data-flow-diagram.png)
+
 ## FreeRTOS Architecture
 
 The application uses three FreeRTOS tasks, one queue and one event group. All three tasks run at the same priority (5).

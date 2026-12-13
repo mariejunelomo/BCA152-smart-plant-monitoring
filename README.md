@@ -339,6 +339,14 @@ pio run -t upload -t monitor
 - Use a 2.4 GHz Wi-Fi network.
 - The build setting `CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_CROSS_SIGNED_VERIFY=y` in `sdkconfig.esp32-s3-devkitc-1` must stay enabled, or the Discord alert fails with a certificate error.
 
+## Running the Wokwi Simulation
+
+A Wokwi simulation was not performed for this project.
+
+Functional verification was conducted on a physical ESP32-S3 using a B10K potentiometer to simulate soil moisture conditions and a DHT11 sensor to measure temperature and humidity.
+
+Wi-Fi connectivity, notification delivery, state transitions, recovery messages, and cooldown behavior were verified through hardware testing.
+
 ## Unit Testing
 
 The project includes a host-native automated unit test suite for the shared plant logic module. The tests use GCC and can run on a computer without an ESP32 board.

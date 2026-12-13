@@ -187,7 +187,7 @@ Other rules:
 ## Repository Structure
 
 ```text
-BCA151-smart-plant-monitoring/
+BCA152-smart-plant-monitoring/
 ├── .vscode/
 │   └── extensions.json
 ├── docs/
@@ -260,7 +260,7 @@ The Wi-Fi, Telegram, Gmail, ntfy and Discord credential headers are stored local
 ### Get the code
 
 ````
-git clone https://github.com/mariejunelomo/BCA151-smart-plant-monitoring.git
+git clone https://github.com/mariejunelomo/BCA152-smart-plant-monitoring.git
 ````
 
 Open the folder in VS Code with PlatformIO.
